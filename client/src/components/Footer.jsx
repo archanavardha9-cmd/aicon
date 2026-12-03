@@ -86,8 +86,19 @@ export default function Footer() {
         </div>
 
         <div className="site-footer__bottom">
-          <span>
-            {t("footer.copyright", { year: new Date().getFullYear(), company: contactDetails.companyName })}
+          <span className="site-footer__copyright">
+            <span>
+              {t("footer.copyright", { year: new Date().getFullYear(), company: contactDetails.companyName })}
+            </span>
+            <span className="site-footer__credit-sep" aria-hidden="true">·</span>
+            <a
+              className="site-footer__credit"
+              href="https://web.vardha.live"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Designed and Developed by Vardha Links
+            </a>
           </span>
           <span>
             {t("footer.innovationQualityTrust")}

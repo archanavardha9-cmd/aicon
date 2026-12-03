@@ -1202,6 +1202,34 @@ body.no-scroll {
   color: var(--color-champagne);
 }
 
+.site-footer__copyright {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.site-footer__credit {
+  color: var(--color-blue);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.2px;
+  transition: color 160ms ease, opacity 160ms ease;
+}
+
+.site-footer__credit:hover {
+  color: #173b63;
+}
+
+[data-theme="dark"] .site-footer__credit {
+  color: var(--color-champagne);
+}
+
+[data-theme="dark"] .site-footer__credit:hover {
+  color: #f2e9d5;
+}
+
 .page-intro {
   position: relative;
   overflow: hidden;
