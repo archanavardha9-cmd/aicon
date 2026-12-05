@@ -1210,23 +1210,29 @@ body.no-scroll {
 }
 
 .site-footer__credit {
-  color: var(--color-blue);
-  font-weight: 600;
+  color: inherit;
+  font-weight: 400;
   text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1.2px;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
   transition: color 160ms ease, opacity 160ms ease;
 }
 
-.site-footer__credit:hover {
+.site-footer__credit-brand {
+  color: var(--color-blue);
+  font-weight: 700;
+  transition: color 160ms ease;
+}
+
+.site-footer__credit:hover .site-footer__credit-brand {
   color: #173b63;
 }
 
-[data-theme="dark"] .site-footer__credit {
+[data-theme="dark"] .site-footer__credit-brand {
   color: var(--color-champagne);
 }
 
-[data-theme="dark"] .site-footer__credit:hover {
+[data-theme="dark"] .site-footer__credit:hover .site-footer__credit-brand {
   color: #f2e9d5;
 }
 

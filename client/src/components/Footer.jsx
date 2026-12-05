@@ -97,7 +97,8 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Designed and Developed by Vardha Links
+              Designed and Developed by{' '}
+              <span className="site-footer__credit-brand">Vardha Technologies</span>
             </a>
           </span>
           <span>
